@@ -26,8 +26,7 @@ nameButton.addEventListener("click", function () {
         alert("Bạn chưa nhập tên. Hãy thử lại nhé!");
     } else {
         userName = userName.trim();
-        greetingElement.textContent = sessionGreeting + ", " + userName + "! Chào mừng bạn đến
-với Mobile Shop";
+        greetingElement.textContent = sessionGreeting + ", " + userName + "! Chào mừng bạn đến với Mobile Shop";
         nameButton.textContent = "Đổi tên";
         console.log("Đã chào: " + userName);
     }
